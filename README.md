@@ -1,4 +1,4 @@
-# Анализ вакансий HeadHunter (Data Understanding)
+# Анализ вакансий HeadHunter
 
 Проект по анализу базы вакансий HeadHunter (`project_sql`) в рамках подготовки ML-модели рекомендаций вакансий для Data Scientist.
 
